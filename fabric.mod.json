@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "slashshop",
+  "version": "${version}",
+  "name": "SlashShop",
+  "description": "DonutSMP gambling, economy and auction utility client with CPvP/PvP HUD tools and a modern ClickGUI.",
+  "authors": ["SlashShop"],
+  "license": "MIT",
+  "icon": "assets/slashshop/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.slashshop.SlashShopClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
